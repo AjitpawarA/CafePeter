@@ -1,12 +1,12 @@
 import type { Metadata } from 'next';
-import { Alegreya } from 'next/font/google';
+import { Inter } from 'next/font/google';
 import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 import { cn } from '@/lib/utils';
 
-const alegreya = Alegreya({
+const inter = Inter({
   subsets: ['latin'],
-  variable: '--font-alegreya',
+  variable: '--font-inter',
 });
 
 export const metadata: Metadata = {
@@ -23,7 +23,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="!scroll-smooth">
-      <body className={cn('min-h-screen bg-background font-body antialiased', alegreya.variable)}>
+      <body className={cn('min-h-screen bg-background font-body antialiased', inter.variable)}>
         {children}
         <Toaster />
       </body>

@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
+import Bubbles from '../ui/bubbles';
 
 const Hero = () => {
   const heroImage = PlaceHolderImages.find(p => p.id === 'hero-background');
@@ -11,16 +12,19 @@ const Hero = () => {
   return (
     <section id="hero" className="relative h-screen flex items-center justify-center text-center text-white overflow-hidden p-0">
       <div className="absolute inset-0 z-0">
-        <Image
-          src={heroImage?.imageUrl || ''}
-          alt={heroImage?.description || "Ambiance of Cafe Peter"}
-          fill
-          className="object-cover"
-          priority
-          data-ai-hint={heroImage?.imageHint}
-        />
+        {heroImage && (
+            <Image
+            src={heroImage.imageUrl}
+            alt={heroImage.description}
+            fill
+            className="object-cover"
+            priority
+            data-ai-hint={heroImage.imageHint}
+            />
+        )}
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent"></div>
         <div className="absolute inset-0 bg-gradient-to-r from-primary/30 to-accent/20"></div>
+        <Bubbles />
       </div>
       
       <div className="relative z-10 flex flex-col items-center animate-fade-in-up animation-delay-300">

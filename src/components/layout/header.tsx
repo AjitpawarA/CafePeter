@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { Menu, X } from 'lucide-react';
+import { Menu } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 import {
@@ -34,7 +34,7 @@ const Header = () => {
   const NavContent = () => (
     <>
       {navLinks.map((link) => (
-        <Button key={link.href} variant="link" asChild className="text-lg md:text-sm font-medium text-primary-foreground hover:text-accent transition-colors duration-300">
+        <Button key={link.href} variant="link" asChild className="text-lg md:text-sm font-medium text-white hover:text-accent transition-colors duration-300">
           <Link href={link.href}>{link.label}</Link>
         </Button>
       ))}
@@ -49,7 +49,7 @@ const Header = () => {
       )}
     >
       <div className="container mx-auto px-4 h-20 flex justify-between items-center">
-        <Link href="/" className="text-2xl md:text-3xl font-bold font-headline text-accent tracking-wider">
+        <Link href="/" className="text-2xl md:text-3xl font-bold font-headline text-white tracking-wider">
           CAFE PETER
         </Link>
 
@@ -60,7 +60,7 @@ const Header = () => {
         <div className="md:hidden">
           <Sheet>
             <SheetTrigger asChild>
-              <Button variant="ghost" size="icon" className="text-accent hover:bg-accent/10">
+              <Button variant="ghost" size="icon" className="text-white hover:bg-white/10">
                 <Menu />
               </Button>
             </SheetTrigger>
