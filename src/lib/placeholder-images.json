@@ -1,3 +1,94 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Stylish and calm interior of Cafe Peter.",
+      "imageUrl": "https://images.unsplash.com/photo-1612192527395-06b72da6b35a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjYWZlJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzY3MDI1NDU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cafe interior"
+    },
+    {
+      "id": "cafe-latte",
+      "description": "A cup of cafe latte with beautiful latte art.",
+      "imageUrl": "https://images.unsplash.com/photo-1628615682934-c54e6cbff38b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjYWZlJTIwbGF0dGV8ZW58MHx8fHwxNzY3MDYyNTUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cafe latte"
+    },
+    {
+      "id": "veg-mexican-pizza",
+      "description": "A delicious and colorful Veg Mexican Pizza.",
+      "imageUrl": "https://images.unsplash.com/photo-1666304819875-bb1ef98391bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtZXhpY2FuJTIwcGl6emF8ZW58MHx8fHwxNzY3MDcyMjIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mexican pizza"
+    },
+    {
+      "id": "tandoori-paneer-pizza",
+      "description": "A Tandoori Paneer Pizza with fresh toppings.",
+      "imageUrl": "https://images.unsplash.com/photo-1693609930470-2eb935294945?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0YW5kb29yaSUyMHBpenphfGVufDB8fHx8MTc2NzA3MjIyMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tandoori pizza"
+    },
+    {
+      "id": "chicken-alfredo-pasta",
+      "description": "A creamy bowl of Chicken Alfredo Pasta.",
+      "imageUrl": "https://images.unsplash.com/photo-1693609929945-b01ae4f2d602?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhbGZyZWRvJTIwcGFzdGF8ZW58MHx8fHwxNzY3MDcyMjIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "alfredo pasta"
+    },
+    {
+      "id": "cafe-americano",
+      "description": "A classic cup of Cafe Americano.",
+      "imageUrl": "https://images.unsplash.com/photo-1669872484166-e11b9638b50e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbWVyaWNhbm8lMjBjb2ZmZWV8ZW58MHx8fHwxNzY3MDcyMjIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "americano coffee"
+    },
+    {
+      "id": "hazelnut-cappuccino",
+      "description": "A warm Hazelnut Cappuccino.",
+      "imageUrl": "https://images.unsplash.com/photo-1561630439-2ebfb3f7bcef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjYXBwdWNjaW5vJTIwY3VwfGVufDB8fHx8MTc2Njk5NjQ3MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cappuccino cup"
+    },
+    {
+      "id": "gallery-1",
+      "description": "Wide shot of the cafe's modern interior and seating area.",
+      "imageUrl": "https://images.unsplash.com/photo-1688572809159-6dcee36674b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjYWZlJTIwc2VhdGluZ3xlbnwwfHx8fDE3NjcwMzI1NzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cafe seating"
+    },
+    {
+      "id": "gallery-2",
+      "description": "A vertical shot of a beautifully presented cup of coffee.",
+      "imageUrl": "https://images.unsplash.com/photo-1595434091143-b375ced5fe5c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb2ZmZWUlMjBjdXB8ZW58MHx8fHwxNzY3MDcyMjIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coffee cup"
+    },
+    {
+      "id": "gallery-3",
+      "description": "A freshly baked pizza on a wooden board.",
+      "imageUrl": "https://images.unsplash.com/photo-1666040401528-c8066902d8b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwaXp6YSUyMGZvb2R8ZW58MHx8fHwxNzY2OTY1NDk1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pizza food"
+    },
+    {
+      "id": "gallery-4",
+      "description": "Group of friends laughing and talking at a table.",
+      "imageUrl": "https://images.unsplash.com/photo-1601758004484-733647916908?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmcmllbmRzJTIwY2FmZXxlbnwwfHx8fDE3NjcwNzIyMjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "friends cafe"
+    },
+    {
+      "id": "gallery-5",
+      "description": "A vertical shot of a gourmet pasta dish.",
+      "imageUrl": "https://images.unsplash.com/photo-1599749011927-9a77278bfa61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwYXN0YSUyMGRpc2h8ZW58MHx8fHwxNzY3MDA0MDEwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pasta dish"
+    },
+    {
+      "id": "gallery-6",
+      "description": "The welcoming exterior facade of Cafe Peter.",
+      "imageUrl": "https://images.unsplash.com/photo-1586253181808-c030e7e1aa5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYWZlJTIwZXh0ZXJpb3J8ZW58MHx8fHwxNzY2OTk5OTk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cafe exterior"
+    },
+    {
+      "id": "gallery-7",
+      "description": "Close up of a barista making latte art.",
+      "imageUrl": "https://images.unsplash.com/photo-1512568400610-62da28bc8a13?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxsYXR0ZSUyMGFydHxlbnwwfHx8fDE3NjY5NjgzMTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "latte art"
+    },
+    {
+      "id": "gallery-8",
+      "description": "A cozy corner with comfortable armchairs.",
+      "imageUrl": "https://images.unsplash.com/photo-1745240333859-f0128bcb1e5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb3p5JTIwY29ybmVyfGVufDB8fHx8MTc2Njk5OTk5Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cozy corner"
+    }
+  ]
 }
